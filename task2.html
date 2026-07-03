@@ -1,24 +1,40 @@
 <!DOCTYPE html>
     <html lang="en">
 <head>
+    <style>
+        label{
+            color: blue;
+        }
+        .fil {
+                color:darkred;
+        }
+        form{
+            background-color: aquamarine;
+        }
+    </style>
+
+
+
     <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>Student Registration Form</title>
-    <header>
+    
+   </head>  
+         <header>
 <h1>Student regestration form</h1>
     </header>
     <form action=""><div>
-        <label for="name">Full name</label>
+        <label class="fil" for="name">Full name</label>
             <input type="text">
-                 <label for="email">Email</label>
+                 <label class="fil" for="email">Email</label>
                     <input type="email">
-                        <label for="password">password</label>
-                            <input type="password">
-                                <label for="age">Age</label>
+                        <label class="fil" for="password">password</label>
+                            <input class="fil" type="password">
+                                <label class="fil" for="age">Age</label>
                              <input type="number">
-                        <label for="birthday">Date of Birth</label>
+                        <label class="fil" for="birthday">Date of Birth</label>
                     <input type="date"><br><br> <hr>
-                <label for="Gender"> <strong>Gender</strong></label><br>
+                <label style="color: chocolate;" for="Gender"> <strong>Gender</strong></label><br>
          <input type="radio" >Male <br>
     <input type="radio" >Female <br>
 <input type="radio" >Others <br><br>
